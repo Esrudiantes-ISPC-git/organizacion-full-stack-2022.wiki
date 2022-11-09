@@ -1,3 +1,5 @@
+
+![Captura desde 2022-11-05 10-45-21](https://user-images.githubusercontent.com/105944091/200898420-376c0d90-621f-4975-a5f8-6565ecefa6e9.png)
 ## Qué salió bien
 - De a poco hemos podido establecer una continuidad en las reuniones y mejorar la comunicación con el equipo.
 - Logramos cumplir con varios requerimientos del sprint, y dejar al menos en proceso varios que no pudimos concluir.
