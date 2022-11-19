@@ -1,7 +1,6 @@
 # Qué salió bien
 * Logramos mejorar la comunicación con el equipo y la distribución de tareas.
-* Logramos cumplir con los objetivos del sprint.
-* Logramos completar tareas pendientes.
+* Logramos cumplir con casi todos los objetivos del sprint y tareas pendientes.
 * Estuvimos más cómodos con las fechas, al organizarnos mejor.
 
 # Qué podemos mejorar
