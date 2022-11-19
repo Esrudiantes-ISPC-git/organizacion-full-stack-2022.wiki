@@ -1,1 +1,1 @@
-[VIDEO](https://youtu.be/elYuNMi9Wss)
+https://youtu.be/elYuNMi9Wss
